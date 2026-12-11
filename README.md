@@ -4,7 +4,7 @@ CertiFlow is a certificate processing and management application designed to ing
 
 ## Technology Stack
 
-- **Frontend:** HTML, CSS, Vanilla JavaScript
+- **Frontend:**React.js
 - **Backend:** Python, FastAPI
 - **Database:** SQLite
 - **AI:** Groq API
